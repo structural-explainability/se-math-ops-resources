@@ -16,7 +16,7 @@ related to mathematics and mathematical discovery.
 
 ## Collections
 
-| Collection                        | What you will find                                                        |
+| Collection                        | Content                                                                   |
 | --------------------------------- | ------------------------------------------------------------------------- |
 | [Discoveries](discoveries.md)     | Stories of mathematical discovery, open problems and new results          |
 | [Visualization](visualization.md) | Animation, interactive explanations and visual tools                      |
