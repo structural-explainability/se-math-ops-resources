@@ -1,0 +1,37 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+type: software
+message: "If you use this collection, please cite it using the metadata in this file. Cite linked resources to their own creators."
+
+title: "Structural Explainability: Mathematical Operations Resources"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/structural-explainability/se-math-ops-resources"
+url: "https://structural-explainability.github.io/se-math-ops-resources/"
+license: MIT
+
+abstract: >
+  A curated collection of links to accessible explanations,
+  visualizations, videos, interactive demonstrations and
+  computational resources about mathematics and mathematical
+  discovery. Every resource belongs to its creators and is
+  credited to them. The collection links to resources; it does
+  not copy or re-host them.
+
+keywords:
+  - structural-explainability
+  - mathematics
+  - mathematical-discovery
+  - visualization
+  - learning-resources
+  - curated-collection

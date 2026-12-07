@@ -1,0 +1,35 @@
+# ============================================================
+# .gitignore (SE docs repository)
+# ============================================================
+# Updated: 2026-12-07
+
+# WHY: Zensical build output is generated from docs/.
+site/
+
+# WHY: Machine-local environments and caches.
+.venv/
+.cache/
+.ruff_cache/
+__pycache__/
+
+# WHY: Private notes stay local.
+PRIVATE-NOTES.md
+PRIVATE_NOTES.md
+
+# WHY: Operating-system and editor files.
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.code-workspace
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# WHY: Secrets never belong in the repository.
+.env
+.env.*
+!.env.example
+
+# WHY: Logs are regenerated.
+*.log

@@ -1,0 +1,27 @@
+# ============================================================
+# pyproject.toml (docs-only repository)
+# ============================================================
+# WHY: No Python package. This file declares the documentation toolchain
+#      so `uv sync` and the deploy workflow use a locked Zensical version.
+
+[project]
+name = "se-math-ops-resources"
+version = "1.0.0" # Fixed tooling metadata; not a documentation release version.
+description = "Curated resources for exploring mathematics, mathematical discovery and connections."
+readme = "README.md"
+requires-python = ">=3.15"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Denise Case" }]
+dependencies = []
+
+[dependency-groups]
+docs = [
+    "zensical", # WHY: Builds the documentation site.
+]
+
+[tool.uv]
+# WHY: Install all dependency groups by default.
+default-groups = "all"
+# WHY: There is no package to build or install.
+package = false

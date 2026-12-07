@@ -1,0 +1,57 @@
+# ============================================================
+# SE_MANIFEST.toml (Repository Declaration)
+# ============================================================
+
+schema = "se-manifest-schema"
+schema_version = "0.6.1"
+schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
+
+[meta]
+framework = "Structural Explainability"
+framework_url = "https://github.com/structural-explainability"
+purpose = "Declares this repository's role in the Structural Explainability ecosystem."
+
+[repository]
+organization = "structural-explainability"
+name = "se-math-ops-resources"
+class = "docs"
+kind = "resources"
+status = "active"
+since = "2026"
+summary = "Curated links to accessible explanations, visualizations, videos, interactive demonstrations and computational resources about mathematics and mathematical discovery."
+
+[layer]
+space = "research"
+role = "learning-resources"
+
+[depends]
+required = []
+optional = []
+
+[provides]
+artifacts = [
+    "README.md",
+    "docs/",
+]
+
+[scope]
+includes = [
+    "links to publicly available mathematical explanations and visualizations",
+    "videos, interactive demonstrations and computational tools by others",
+    "credit to the creators of each linked resource",
+    "resources in any language",
+]
+
+excludes = [
+    "copies or re-hosting of linked content",
+    "scholarly bibliography (see se-bibliography-math-ops)",
+    "endorsement of the correctness of linked content",
+    "research results or experimental records",
+]
+
+[citation]
+cff = "CITATION.cff"
+preferred = "CITATION.cff"
+
+[traceability]
+identifier_map = "none"

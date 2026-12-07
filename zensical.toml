@@ -1,0 +1,59 @@
+# ============================================================
+# zensical.toml (SE docs repository)
+# ============================================================
+# Updated: 2026-12-07
+#
+# WHY: Centralizes documentation site configuration.
+# pyproject.toml docs group provides zensical.
+
+[project]
+site_name = "Math Ops Resources" # CUSTOM: Set the name that appears in the browser tab.
+site_url = "https://structural-explainability.github.io/se-math-ops-resources/"
+repo_url = "https://github.com/structural-explainability/se-math-ops-resources"
+repo_name = "se-math-ops-resources"
+site_description = "Explore mathematics, mathematical discovery, and the connections that illuminate our understanding."
+docs_dir = "docs" # source directory for documentation markdown files
+site_dir = "site" # output directory for generated site (ignored by Git; not in repo)
+edit_uri = "edit/main/docs/" # "Edit this page" links (GitHub)
+
+# CUSTOM: Explicit navigation keeps the public entry point stable.
+nav = [
+    { "Home" = "index.md" },
+    { "Collections" = [
+        { "Overview" = "en/index.md" },
+        { "Discoveries" = "en/discoveries.md" },
+        { "Visualization" = "en/visualization.md" },
+        { "Proofs" = "en/proofs.md" },
+        { "Connections" = "en/connections.md" },
+        { "Computation" = "en/computation.md" },
+        { "AI and Mathematics" = "en/ai.md" },
+        { "Knowledge" = "en/knowledge.md" },
+        { "History" = "en/history.md" },
+    ] },
+    { "Intake" = [
+        { "Pending Resources" = "en/resources-pending.md" },
+    ] },
+]
+
+[project.extra]
+# WHY: Social links provide easy access to project repositories and profiles.
+social = [
+    {icon = "fontawesome/brands/github", link = "https://github.com/structural-explainability/se-math-ops-resources" },
+]
+
+[project.markdown_extensions]
+admonition = {} # WHY: Allows shaded blocks for notices.
+md_in_html = {} # WHY: Allow Markdown inside HTML blocks when the opening tag includes `markdown`.
+pymdownx.superfences = {} # WHY: Fenced code blocks.
+tables = {} # WHY: Resource tables.
+
+[project.theme]
+language = "en"
+features = [
+    "navigation.tracking",
+    "navigation.path",
+    "navigation.indexes",
+    "navigation.sections",
+    "toc.follow",
+    "navigation.top",
+]
