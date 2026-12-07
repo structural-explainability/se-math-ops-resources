@@ -1,13 +1,14 @@
-<!--
-============================================================
-CHANGELOG.md (ALL-DOC-SITE-REPOS)
-============================================================
+# <!--
+
+# CHANGELOG.md (ALL-DOC-SITE-REPOS)
+
 Updated: 2026-12-07
 
 APPLIES: Repositories whose primary deliverable is a continuously
 published documentation, educational, reference or resource site.
 
 Examples:
+
 - Documentation guides
 - Educational materials
 - Curated resource collections
@@ -15,6 +16,7 @@ Examples:
 - Reference websites
 
 DOES NOT APPLY:
+
 - Repositories that distribute versioned software packages.
 - Repositories whose primary deliverables are versioned instruments.
 - Finalized scientific records governed by preservation contracts.
@@ -23,8 +25,8 @@ REQ: Maintain documentation quality and publication workflows.
 REQ: Preserve repository history.
 WHY: Support continuous publication without unnecessary releases.
 
-CUSTOM: Replace project-specific entries and links.
-============================================================
+# CUSTOM: Replace project-specific entries and links.
+
 -->
 
 # Changelog
@@ -80,6 +82,18 @@ Git history provides the complete record of repository changes.
 - Routine changes do not require changelog entries.
 - Semantic versioning, version tags and GitHub Releases
   are not required.
+
+## Documentation Requirements
+
+After changes, verify:
+
+- Documentation builds successfully.
+- Navigation and internal links resolve.
+- External resources are credited.
+- Headers, column names and navigation use plain nouns
+  (they scan faster and translate cleanly).
+- Citation metadata is accurate.
+- Generated and temporary files are excluded from Git.
 
 ## Versioning Metadata
 
@@ -148,15 +162,6 @@ uv run python -m zensical build
 ```
 
 Review the generated documentation site.
-
-Confirm:
-
-- Documentation builds successfully.
-- Navigation and internal links resolve.
-- External resources are appropriately credited.
-- Citation metadata is accurate.
-- Generated and temporary files are excluded from Git.
-- Repository changes are intentional.
 
 If the repository uses the standard `sit.ps1` script,
 run it last to include all changes.
